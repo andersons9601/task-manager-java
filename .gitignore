@@ -1,0 +1,11 @@
+# Ignorar arquivos compilados do Java
+bin/
+*.class
+
+# Ignorar o banco de dados de testes local
+banco_tarefas.db
+
+# Ignorar configurações pessoais da IDE
+.vscode/
+.classpath
+.project
